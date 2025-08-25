@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HostPilot – Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #111; max-width: 860px; margin: 40px auto; padding: 0 20px; }
+  h1, h2 { color: #ff385c; }
+  code { background:#f6f6f6; padding:2px 4px; border-radius:4px; }
+  .muted { color:#555; }
+</style>
+</head>
+<body>
+<h1>HostPilot – Privacy Policy</h1>
+<p class="muted">Effective date: 2025-08-16</p>
+
+<p><strong>HostPilot</strong> is a Chrome extension that helps hosts draft replies inside the web inbox. This policy describes what information the extension accesses, how it’s used, and your choices.</p>
+
+<h2>What data the extension accesses</h2>
+<ul>
+  <li><strong>Page content you view</strong> on supported message pages (e.g., the current conversation text, guest name, dates). This access happens only when you activate the extension on that tab.</li>
+  <li><strong>Preferences you set</strong> inside the extension (e.g., tone defaults, saved reply templates, and—if you provide one—your API endpoint and/or key).</li>
+</ul>
+
+<h2>How your data is used</h2>
+<ul>
+  <li>The conversation text <strong>is sent to your configured backend</strong> (e.g., your own API/OpenAI endpoint) <strong>solely to generate a draft reply</strong>. The extension itself does not retain this text after a draft is produced.</li>
+  <li>Your templates, preferences, and any API endpoint/key are stored using <code>chrome.storage</code> on your device to operate the extension.</li>
+  <li>No data is used for advertising or user profiling.</li>
+</ul>
+
+<h2>Data sharing & selling</h2>
+<p><strong>We do not sell or share personal information with third parties</strong>. Network requests are made only to the backend you configure for text generation. If that backend is operated by you or a provider (e.g., Azure/OpenAI), their privacy terms apply to processing on their systems.</p>
+
+<h2>Retention</h2>
+<ul>
+  <li>The extension does not keep copies of conversation text after generating a draft.</li>
+  <li>Templates, preferences, and optional keys remain in <code>chrome.storage</code> until you remove the extension or clear storage.</li>
+</ul>
+
+<h2>Permissions used</h2>
+<ul>
+  <li><strong>activeTab / host permissions</strong>: read the currently open message thread to prepare a draft and write the draft back into the compose field.</li>
+  <li><strong>scripting</strong>: inject packaged UI/components. No remote code and no <code>eval</code>.</li>
+  <li><strong>storage</strong>: save templates and settings on your device.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+  <li>All network requests are sent over HTTPS.</li>
+  <li>No remote code is executed; all scripts and styles are packaged with the extension.</li>
+  <li>If you store an API key, it is saved locally via Chrome storage on your machine and transmitted only to the backend you configure.</li>
+</ul>
+
+<h2>Your choices</h2>
+<ul>
+  <li>You can view and delete saved templates and settings at any time from the extension options, or remove the extension to delete local data.</li>
+  <li>You can revoke site access in Chrome’s extension settings.</li>
+</ul>
+
+<h2>Children’s privacy</h2>
+<p>The extension is not directed to children under 13 and does not knowingly collect information from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy as the extension evolves. Significant changes will update the effective date above.</p>
+
+<h2>Contact</h2>
+<p>Questions? Reach out at <a href="mailto:youremail@example.com">youremail@example.com</a>.</p>
+
+<p class="muted">Not affiliated with or endorsed by Airbnb.</p>
+</body>
+</html>
